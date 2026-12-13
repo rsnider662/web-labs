@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE order>
+<order id="A-1043">
+  <item sku="USB-01" quantity="2"/>
+  <note>Документ с объявлением DOCTYPE</note>
+</order>
